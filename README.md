@@ -26,4 +26,4 @@ Aplikacja korzysta ze standardu **OAuth 2.0 (grant_type: authorization_code)** z
 Aplikacja uruchamiana jest wyłącznie lokalnie na komputerze właściciela. Klucze API (`Client ID`, `Client Secret`) oraz tokeny OAuth przechowywane są lokalnie w plikach chronionych przed udostępnianiem (`.env` / lokalna baza danych SQLite) i nie są przekazywane osobom trzecim ani na inne platformy.
 
 ## 6. Dane kontaktowe
-- Kontakt w sprawach technicznych i weryfikacji aplikacji: **twoj.email@domena.pl**
+- Kontakt w sprawach technicznych i weryfikacji aplikacji: **smartprotectallegro@gmail.com**
